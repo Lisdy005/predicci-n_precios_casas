@@ -1,4 +1,4 @@
-# Predicción de Precios de Casas 🏠
+# Predicción de Precios de Casas 
 
 Proyecto universitario de **Inteligencia Artificial** de Lisdania Diaz: regresión tabular para estimar el **precio continuo** de una vivienda a partir de sus características (área, habitaciones, baños, año de construcción, garaje, jardín y ubicación).
 
@@ -10,7 +10,7 @@ Los cinco modelos se compararon con la **misma validación cruzada de 5 folds so
 
 | Modelo | RMSE_CV (train) | RMSE (test) | MAE (test) | R² (test) |
 |---|---|---|---|---|
-| **Random Forest** 🏆 | **$30,713** | **$28,377** | **$18,544** | **0.887** |
+| **Random Forest**  | **$30,713** | **$28,377** | **$18,544** | **0.887** |
 | Ridge (CV) | $35,837 | $36,346 | $24,352 | 0.814 |
 | Lasso (CV) | $35,846 | $36,337 | $24,341 | 0.814 |
 | Regresión Lineal (línea base) | $35,848 | $36,334 | $24,331 | 0.814 |
