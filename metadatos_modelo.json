@@ -1,0 +1,59 @@
+{
+  "mejor_modelo": "Random Forest",
+  "rmse_test": 28377.21965694302,
+  "mae_test": 18544.162150769516,
+  "r2_test": 0.8867388497733941,
+  "es_sintetico": false,
+  "origen_datos": "Ames Housing (De Cock, 2011): ventas reales en Ames, Iowa, 2006-2010",
+  "sklearn_version": "1.9.1",
+  "rangos": {
+    "area_m2": [
+      31.0,
+      354.9
+    ],
+    "habitaciones": [
+      0.0,
+      6.0
+    ],
+    "banos": [
+      1.0,
+      7.0
+    ],
+    "anio_construccion": [
+      1872.0,
+      2010.0
+    ]
+  },
+  "zonas": [
+    "Bloomington Heights",
+    "Blueste",
+    "Briardale",
+    "Brookside",
+    "Clear Creek",
+    "College Creek",
+    "Crawford",
+    "Edwards",
+    "Gilbert",
+    "Green Hills",
+    "Greens",
+    "Iowa DOT and Rail Road",
+    "Landmark",
+    "Meadow Village",
+    "Mitchell",
+    "North Ames",
+    "Northpark Villa",
+    "Northridge",
+    "Northridge Heights",
+    "Northwest Ames",
+    "Old Town",
+    "Sawyer",
+    "Sawyer West",
+    "Somerset",
+    "South and West of Iowa State University",
+    "Stone Brook",
+    "Timberland",
+    "Veenker"
+  ],
+  "zona_por_defecto": "North Ames",
+  "min_frecuencia_zona": 20
+}
