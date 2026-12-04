@@ -77,7 +77,7 @@ El modelo ya viene exportado. Si la app da un error al cargarlo (porque tu versi
 
 ## La app
 
-`streamlit run app.py` abre la app, con los colores en `.streamlit/config.toml` (verde y blanco). Tiene tres pestañas:
+`streamlit run app.py` abre la app, con los colores en `.streamlit/config.toml` (verde y blanco, con modo claro y oscuro; se elige en el menú ⋮). Tiene tres pestañas:
 
 - **Estimar precio:** eliges el barrio y las características de la casa; el precio se actualiza al instante y se compara con las ventas reales de ese barrio y su ubicación en el mapa.
 - **Barrios:** mapa y tabla de los 28 barrios con su precio mediano, precio por m² y número de ventas.
